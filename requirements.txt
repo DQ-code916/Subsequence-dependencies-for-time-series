@@ -1,0 +1,8 @@
+# Motiflets is bundled under motiflets-main/; DL baselines are optional.
+numpy
+pandas
+numba
+scipy
+scikit-learn
+matplotlib
+torch
