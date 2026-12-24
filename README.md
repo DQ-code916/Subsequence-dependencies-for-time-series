@@ -85,15 +85,15 @@ run("Trace")
 
 ## Datasets
 
-- **glucose_T1**: [UC_HT_T1DM](https://github.com/fisiologiacuantitativauc/UC_HT_T1DM)
-- **exchange_rate**: [multivariate-time-series-data](https://github.com/laiguokun/multivariate-time-series-data)
-- **GPS**: [CDI25](https://github.com/CDI25/CDI25)
-- **Motion**: [mems-calib](https://github.com/dusan-nemec/mems-calib/tree/master)
-- **TIDE**: [NOAA Tides & Currents, San Francisco Station 9414290](https://www.tidesandcurrents.noaa.gov/stationhome.html?id=9414290)
-- **SMAP**: [SMAP_MSL (TranAD)](https://github.com/imperial-qore/TranAD/tree/main/data/SMAP_MSL)
-- **VALVE**: [skoltech-anomaly-benchmark-skab](https://www.kaggle.com/datasets/yuriykatser/skoltech-anomaly-benchmark-skab)
-- **wave**: [east-atlantic-swan-wave-periods](https://www.kaggle.com/datasets/thedevastator/east-atlantic-swan-wave-periods)
-- **Trace, Coffee, Lighting7**: [UCR Time Series Archive](https://www.cs.ucr.edu/~eamonn/time_series_data/)
+- **glucose_T1**: https://github.com/fisiologiacuantitativauc/UC_HT_T1DM
+- **exchange_rate**: https://github.com/laiguokun/multivariate-time-series-data
+- **GPS**: https://github.com/CDI25/CDI25
+- **Motion**: https://github.com/dusan-nemec/mems-calib/tree/master
+- **TIDE**: https://www.tidesandcurrents.noaa.gov/stationhome.html?id=9414290
+- **SMAP**: https://github.com/imperial-qore/TranAD/tree/main/data/SMAP_MSL
+- **VALVE**: https://www.kaggle.com/datasets/yuriykatser/skoltech-anomaly-benchmark-skab
+- **wave**: https://www.kaggle.com/datasets/thedevastator/east-atlantic-swan-wave-periods
+- **Trace, Coffee, Lighting7**: https://www.cs.ucr.edu/~eamonn/time_series_data/
 
 ## Tools
 
